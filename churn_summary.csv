@@ -1,0 +1,4 @@
+contract,total_customers,churned,churn_rate,avg_monthly,avg_tenure
+Month-to-month,541,173,32.0%,64.23,35.11
+One year,225,14,6.0%,66.29,34.63
+Two year,234,17,7.0%,62.49,36.52
